@@ -1,1 +1,0 @@
-[![pages-build-deployment](https://github.com/mmdreza1385/mihanwebkeshavarz.ir/actions/workflows/pages/pages-build-deployment/badge.svg?branch=main)](https://github.com/mmdreza1385/mihanwebkeshavarz.ir/actions/workflows/pages/pages-build-deployment)
